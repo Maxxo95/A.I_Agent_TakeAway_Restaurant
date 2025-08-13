@@ -1,2 +1,3 @@
 # A.I_Agent_TakeAway_Restaurant
 
+This portfolio project demonstrates a production-minded Retrieval-Augmented Generation (RAG) assistant for a takeaway restaurant franchise. The deliverable is a grounded text-chat agent that answers customer questions from indexed franchise documents, supports a test bookings flow via n8n, and logs conversations for analytics and compliance. The work uses a conservative, 2-week sprint cadence focused on measurable pilot KPIs (auto-resolution, CSAT, booking completion), explicit GDPR/PII controls, and a clear rollout plan designed to minimize risk and show fast, demonstrable business impact.
